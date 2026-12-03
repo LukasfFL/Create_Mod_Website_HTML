@@ -1,78 +1,87 @@
 * {
-    box-sizing: border-box;
+	box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    background: #2b2b2b;
-    color: #ffffff;
-    font-family: "Gill Sans", sans-serif;
+	margin: 0;
+	background: #2b2b2b;
+	color: #ffffff;
+	font-family: "Gill Sans", sans-serif;
 }
 
 img {
-    max-width: 100%;
-    height: auto;
-    display: block;
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+a {
+	color: #00b7ff;
 }
 
 .page {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr;
-    grid-template-areas:
-        "nav"
-        "header"
-        "content";
-    min-height: 100vh;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: auto auto 1fr;
+	grid-template-areas:
+		"nav"
+		"header"
+		"content";
+	min-height: 100vh;
 }
 
 .navbar {
-    grid-area: nav;
+	grid-area: nav;
 }
 
 .site-header {
-    grid-area: header;
+	grid-area: header;
 }
 
 .content {
-    grid-area: content;
+	grid-area: content;
+}
+
+p {
+	max-width: 100ch;
+	line-height: 1.6;
 }
 
 .navbar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    padding: 0.75rem 1.5rem;
-    background: #1e1e1e;
-    position: sticky;
-    top: 0;
-    z-index: 10;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+	padding: 0.75rem 1.5rem;
+	background: #1e1e1e;
+	position: sticky;
+	top: 0;
+	z-index: 10;
 }
 
 .navbar a {
-    color: #ffffff;
-    text-decoration: none;
+	color: #ffffff;
+	text-decoration: none;
 }
 
 .navbar a:hover {
-    text-decoration: underline;
+	text-decoration: underline;
 }
 
 /* Header with logo */
 .site-header {
-    background: #404040;
-    text-align: center;
-    padding: 1.5rem;
+	background: #404040;
+	text-align: center;
+	padding: 1.5rem;
 }
 
 .site-header img {
-    width: 160px;
-    margin: 0 auto;
+	width: 160px;
+	margin: 0 auto;
 }
 
 .content {
-    max-width: 1100px;
-    width: 100%;
-    margin: 0 auto;
-    padding: 1.5rem;
+	max-width: 1100px;
+	width: 100%;
+	margin: 0 auto;
+	padding: 1.5rem;
 }
